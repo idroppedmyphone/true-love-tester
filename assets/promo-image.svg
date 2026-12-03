@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Four colourful logo tiles">
+  <rect x="1" y="1" width="158" height="158" rx="15" fill="#111" stroke="#aaa" stroke-width="3"/>
+  <path fill="#4267B2" d="M4 16Q4 4 16 4h60v76H4z"/>
+  <path fill="#087b27" d="M84 4h60q12 0 12 12v64H84z"/>
+  <path fill="#050505" d="M4 84h72v72H16Q4 156 4 144z"/>
+  <path fill="#d71920" d="M84 84h72v60q0 12-12 12H84z"/>
+  <path fill="white" d="M45 22h14v11h15v13H59v39H44V46H32V33h12V25q0-17 18-17h12v13H62q-3 0-3 4v8H45z" transform="translate(0 5)"/>
+  <circle cx="120" cy="42" r="24" fill="none" stroke="white" stroke-width="7"/>
+  <path d="M105 25l31 34M136 25l-31 34" stroke="white" stroke-width="7" stroke-linecap="round"/>
+  <path d="M35 105v29q0 12 11 12 13 0 13-15v-23h13v27q0 22-25 22-25 0-25-23v-29z" fill="#fff" stroke="#00e5ff" stroke-width="3"/>
+  <path d="M108 143l8-45h11l9 45h-11l-3-24-4 24z" fill="#ffcc00"/>
+  <path d="M94 143l8-45h11l-8 45z" fill="#ffcc00"/>
+</svg>

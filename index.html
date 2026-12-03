@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff47d4">
+  <title>True Love Tester!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game" aria-label="True Love Tester">
+    <section id="promo" aria-label="Vyzone.dev">
+      <img class="promo-image" src="assets/vyzone2.jpg" alt="Vyzone.dev logo">
+      <div class="promo-title">Vyzone.dev</div>
+      <button id="promoPlay" class="promo-play">Visit</button>
+    </section>
+
+    <h1 id="title">True Love Tester!</h1>
+    <div class="name-fields">
+      <input id="name1" maxlength="20" autocomplete="off" placeholder="Name 1" aria-label="Name 1">
+      <input id="name2" maxlength="20" autocomplete="off" placeholder="Name 2" aria-label="Name 2">
+    </div>
+    <button id="testBtn" class="test-button">Test!</button>
+    <div id="percentage" aria-live="polite"></div>
+    <div id="result" aria-live="polite"></div>
+
+    <button id="voteBtn" class="vote-button" hidden>Vote! <span>NEW!</span></button>
+    <button id="shopBtn" class="shop-button" hidden>Shop</button>
+    <button id="skipBtn" class="small-action" hidden>Skip</button>
+    <button id="gamepassBtn" class="small-action" hidden>Gamepass</button>
+
+    <nav class="bottom-actions" aria-label="Game options">
+      <button id="themesBtn" class="theme-toggle">Themes</button>
+    </nav>
+
+    <section id="themeSelector" class="theme-panel" hidden aria-label="Themes">
+      <h2>Themes!</h2>
+      <div class="theme-grid" id="themeGrid"></div>
+    </section>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="confetti" aria-hidden="true"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
